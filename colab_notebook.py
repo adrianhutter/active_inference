@@ -282,7 +282,7 @@ def train_active_inference(
 
     episode_rewards = []
     episode_lengths = []
-    losses = {'gen_loss': [], 'pref_loss': []}
+    losses = {'gen_loss': [], 'pref_loss': [], 'reconstruction_loss': []}
 
     if verbose:
         iterator = tqdm(range(num_episodes), desc="Training Active Inference")
