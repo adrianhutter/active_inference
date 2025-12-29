@@ -2,6 +2,18 @@
 
 An implementation of an Active Inference agent for OpenAI Gym environments, based on the Free Energy Principle. This project demonstrates how biological principles of perception and action can be applied to reinforcement learning tasks.
 
+## 🚀 Quick Start - Google Colab
+
+**New!** Want to run this in your browser with no setup? Check out the **Google Colab version**:
+
+- **`colab_notebook.py`** - Complete notebook with copy-paste ready code blocks
+- **`COLAB_README.md`** - Detailed instructions for using in Colab
+- **Includes PPO comparison** - Compare Active Inference with standard RL (PPO)
+
+Just copy the code blocks into Google Colab cells and run! See [COLAB_README.md](COLAB_README.md) for details.
+
+---
+
 ## What is Active Inference?
 
 **Active Inference** is a theoretical framework from computational neuroscience that describes how agents interact with their environment. It's based on the **Free Energy Principle**, which proposes that biological systems minimize "free energy" - essentially, they minimize surprise and prediction errors.
